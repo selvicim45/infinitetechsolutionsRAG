@@ -1,0 +1,13 @@
+python-dotenv
+fastapi[standard]
+uvicorn
+pydantic
+pypdf
+faiss-cpu
+
+# LangChain 0.3.x family (kept in sync)
+langchain==0.3.27
+langchain-core==0.3.79
+langchain-community==0.3.31
+langchain-openai==0.3.35
+langchain-text-splitters==0.3.11

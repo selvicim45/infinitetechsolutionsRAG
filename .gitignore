@@ -1,0 +1,19 @@
+# Python environment & cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# Environment variables
+.env
+
+# VS Code workspace settings (optional)
+.vscode/
+
+# Build artifacts
+*.log
+
+# FAISS index (optional: only ignore if you build it on the server)
+faiss_index/
